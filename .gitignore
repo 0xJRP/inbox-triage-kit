@@ -1,0 +1,28 @@
+# Secrets — never commit these
+.env
+.env.*
+!.env.example
+*.token
+*.tokens
+*-token.json
+token.json
+tokens.json
+google-token.json
+credentials.json
+client_secret*.json
+
+# Dependencies
+node_modules/
+
+# Generated triage reports (drafts the bot renders locally)
+out/*.json
+out/*.html
+out/*.md
+!out/.gitkeep
+
+# OS / editor cruft
+.DS_Store
+*.log
+npm-debug.log*
+.vscode/
+.idea/

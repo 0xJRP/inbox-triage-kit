@@ -1,0 +1,70 @@
+{
+  "_comment": "Sample inbox used by `npm run dryrun` so you can see the whole pipeline without connecting Gmail. These are fake threads in the same shape fetchThreads() returns from the real Gmail API. Connect your own mailbox with `npm run auth`, then `npm run triage` works on real mail.",
+  "threads": [
+    {
+      "id": "thread-lead-001",
+      "snippet": "Hi, found you through a neighbor. We're remodeling our kitchen this spring...",
+      "subject": "Kitchen remodel quote?",
+      "from": "Dana Whitfield <dana.whitfield@example.com>",
+      "to": "you@example.com",
+      "date": "Mon, 16 Jun 2026 09:12:00 -0700",
+      "body": "Hi,\n\nWe found you through our neighbor the Garcias and they raved about your work. We're planning a kitchen remodel this spring - new cabinets, quartz counters, and we'd like to move the sink to the island. Roughly 180 sq ft. Could you come take a look and put together an estimate? We're flexible on timing in April or May.\n\nThanks,\nDana",
+      "messageCount": 1,
+      "lastMessageId": "msg-lead-001",
+      "lastMessageHeaders": [
+        { "name": "From", "value": "Dana Whitfield <dana.whitfield@example.com>" },
+        { "name": "Subject", "value": "Kitchen remodel quote?" },
+        { "name": "Message-ID", "value": "<lead-001@example.com>" }
+      ]
+    },
+    {
+      "id": "thread-invoice-002",
+      "snippet": "Invoice #4821 from Coastal Supply is now due. Amount: $1,284.50...",
+      "subject": "Invoice #4821 - payment due",
+      "from": "billing@coastalsupply.example",
+      "to": "you@example.com",
+      "date": "Tue, 17 Jun 2026 06:30:00 -0700",
+      "body": "Hello,\n\nThis is a reminder that Invoice #4821 for materials delivered on June 3 is now due. Amount: $1,284.50. Net-15 terms; due date June 18. You can pay online at the portal link below or reply with any questions.\n\nThank you,\nCoastal Supply Billing",
+      "messageCount": 1,
+      "lastMessageId": "msg-invoice-002",
+      "lastMessageHeaders": [
+        { "name": "From", "value": "billing@coastalsupply.example" },
+        { "name": "Subject", "value": "Invoice #4821 - payment due" },
+        { "name": "Message-ID", "value": "<invoice-002@coastalsupply.example>" }
+      ]
+    },
+    {
+      "id": "thread-needsreply-003",
+      "snippet": "Just confirming - are we still on for the walkthrough Thursday at 2pm?...",
+      "subject": "Re: Site walkthrough this week",
+      "from": "Marcus Lee <marcus@brightpath.example>",
+      "to": "you@example.com",
+      "date": "Tue, 17 Jun 2026 14:05:00 -0700",
+      "body": "Hey,\n\nJust confirming - are we still on for the walkthrough Thursday at 2pm? I want to make sure the building manager gives us roof access, so I need to give him a heads up by tomorrow. Let me know either way.\n\nMarcus",
+      "messageCount": 3,
+      "lastMessageId": "msg-needsreply-003",
+      "lastMessageHeaders": [
+        { "name": "From", "value": "Marcus Lee <marcus@brightpath.example>" },
+        { "name": "Subject", "value": "Re: Site walkthrough this week" },
+        { "name": "Message-ID", "value": "<needsreply-003@brightpath.example>" },
+        { "name": "References", "value": "<walkthrough-001@brightpath.example> <walkthrough-002@example.com>" }
+      ]
+    },
+    {
+      "id": "thread-fyi-004",
+      "snippet": "Your weekly industry digest: 5 trends in residential construction...",
+      "subject": "This Week in Building - June 16",
+      "from": "digest@buildingweekly.example",
+      "to": "you@example.com",
+      "date": "Mon, 16 Jun 2026 05:00:00 -0700",
+      "body": "This Week in Building\n\n- Lumber prices ease 3% month over month\n- New energy code takes effect July 1\n- Permit backlogs shrinking in coastal counties\n\nYou are receiving this because you subscribed. Unsubscribe anytime.",
+      "messageCount": 1,
+      "lastMessageId": "msg-fyi-004",
+      "lastMessageHeaders": [
+        { "name": "From", "value": "digest@buildingweekly.example" },
+        { "name": "Subject", "value": "This Week in Building - June 16" },
+        { "name": "Message-ID", "value": "<fyi-004@buildingweekly.example>" }
+      ]
+    }
+  ]
+}

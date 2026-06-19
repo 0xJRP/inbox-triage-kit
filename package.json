@@ -1,0 +1,35 @@
+{
+  "name": "inbox-triage-kit",
+  "version": "1.0.0",
+  "description": "Point Claude at your Gmail and wake up to a sorted inbox. Claude reads new mail, applies labels (Lead / Invoice / FYI / Needs reply), writes a one-line summary per thread, and DRAFTS replies straight into Gmail's Drafts folder. Nothing sends: you open Gmail, glance at the labels and summaries, edit the drafts, and hit send yourself. Read + label + draft only, never auto-send. Your mail stays in your own Google account.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rabbithole Consulting",
+  "homepage": "https://rabbithole.consulting",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0xJRP/inbox-triage-kit.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "inbox-triage": "src/cli.js"
+  },
+  "scripts": {
+    "setup": "node src/setup.js",
+    "auth": "node src/google-auth.js",
+    "dryrun": "node src/cli.js dryrun",
+    "triage": "node src/cli.js triage",
+    "mcp": "node src/mcp-server.js",
+    "start": "node src/cli.js triage",
+    "dev": "node src/cli.js dryrun"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.105.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "googleapis": "^144.0.0",
+    "nodemailer": "^9.0.1",
+    "zod": "^4.0.0"
+  }
+}
